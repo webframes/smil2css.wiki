@@ -1,4 +1,4 @@
-CSS is not compatible with some SMIL features:
+CSS is not compatible with some SMIL features.
 
 ## Most common:
   * Motion path elements: [`<animateMotion>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion),[`<mpath>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/mpath).
