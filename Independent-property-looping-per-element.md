@@ -9,7 +9,7 @@ For example:
 ```
 This will rotate forever, but will only move from left to right *once*. However, trying to convert this with smil2css will not work as expected because CSS does not have this level of control. At this point, there are two options:
 
-### Restructure the SVG
+### 1. Restructure the SVG
 To achieve the same effect, you'd have to move things around to look something like the following example:
 ```xml
 <g>
@@ -21,7 +21,7 @@ To achieve the same effect, you'd have to move things around to look something l
 ```
 Once converted, this will instead forever rotate the shape's `<g>` container while allowing the left-to-right animation to play only once.
 
-### Use something else
+### 2. Use something else
 As funny as it sounds, this is really the only other option. smil2css will throw an error if the `repeatCount` values sibling animation elements do not match.
 
 ### Why not auto-restructure in smil2css?
