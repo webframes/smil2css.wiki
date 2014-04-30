@@ -40,4 +40,4 @@ The above will play frames: 1, 2, ... 1, 2 ... 1, 2, etc. indefinitely.
 </circle>
 ```
 After an initial 2s delay, the above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely.
-This cannot be converted because that initial 2s delay would have to be included at the beginning of frame2's CSS `animation`. As a result, the delay would be repeated with each iteration, which would not be the expected result with SMIL.
+This cannot be converted because that initial 2s delay would have to be included at the beginning of frame2's CSS `animation`. As a result, the delay would be repeated with each iteration, which would not match results with SMIL.
