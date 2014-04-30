@@ -1,6 +1,6 @@
 Welcome to **smil2css**.
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the project
+This wiki is the main source of documentation for **developers** working with (or contributing to) the project.
 
 ## Quick navigation
 | [Limitations](Limitations) | [Roadmap Features](Roadmap-Features) |
