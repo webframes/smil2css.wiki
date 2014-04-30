@@ -30,7 +30,7 @@ The above will play frames: 1, 2, ... 1, 2.
 The above will play frames: 1, 2, ... 1, 2 ... 1, 2, etc. indefinitely.
 
 ## Unaccepted Uses
-### Example 1
+### Pre-delayed loop
 ```xml
 <rect width="100" height="100" visibility="hidden">
 	<animate id="frame1" attributeName="visibility" values="visible" dur="1s" begin="2s;frame2.end" />
@@ -39,4 +39,5 @@ The above will play frames: 1, 2, ... 1, 2 ... 1, 2, etc. indefinitely.
 	<animate id="frame2" attributeName="visibility" values="visible" dur="1s" begin="frame1.end" />
 </circle>
 ```
-The above will play frames: 1, 2.
+After an initial 2s delay, the above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely.
+This cannot be converted because that initial 2s delay would have to be included in front of frame2's CSS `animation`. As a result, the delay would be repeated with each iteration, which would not be the expected result with SMIL.
