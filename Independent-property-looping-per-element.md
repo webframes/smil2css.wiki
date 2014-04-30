@@ -19,7 +19,7 @@ To achieve the same effect, you'd have to move things around to look something l
 	</rect>
 </g>
 ```
-This will loop the shape's `<g>` container instead while allowing its animation to play only once.
+This will forever rotate the shape's `<g>` container instead while allowing the left-to-right animation to play only once.
 
 ### Use something else
 As funny as it sounds, this is really the only other option. smil2css will throw an error if the `repeatCount` values sibling animation elements do not match.
