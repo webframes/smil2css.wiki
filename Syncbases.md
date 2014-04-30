@@ -27,4 +27,4 @@ The above will play frames: 1, 2, ... 1, 2.
 	<animate id="frame2" attributeName="visibility" values="visible" dur="1s" begin="frame1.end" />
 </circle>
 ```
-The above will play frames: 1, 2, ... 1, 2 ... 1, 2, etc. indefinitely
+The above will play frames: 1, 2, ... 1, 2 ... 1, 2, etc. indefinitely.
