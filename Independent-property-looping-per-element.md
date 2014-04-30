@@ -22,7 +22,7 @@ To achieve the same effect, you'd have to move things around to look something l
 Once converted, this will instead forever rotate the shape's `<g>` container while allowing the left-to-right animation to play only once.
 
 ### 2. Use something else
-As funny as it sounds, this is really the only other option. smil2css will throw an error if the `repeatCount` values sibling animation elements do not match.
+As funny as it sounds, this is really the only other option. smil2css will throw an error if the `repeatCount` values of sibling animation elements do not match.
 
 ### Why not auto-restructure in smil2css?
 It *could*, of course, but it'd be very assuming which could cause issues if the SVG document were to contain its own CSS for any of those elements.
