@@ -3,9 +3,11 @@ Syncbases are asynchronous time values that essentially create event listeners w
 ## Accepted Uses
 ```xml
 <rect width="100" height="100">
-    <animate id="box1" attributeName="opacity" from="0" to="1" dur="1s" begin="0s;box2.end" />
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0s;box2.end" id="box1" />
+    <animate attributeName="opacity" from="1" to="0" dur="1s" begin="box1.end" />
 </rect>
-<rect width="100" height="100" x="100" y="100">
-    <animate id="box2" attributeName="opacity" from="0" to="1" dur="1s" begin="box1.end" />
+<rect width="100" height="100" x="100" y="100" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="box1.end" id="box2" />
+    <animate attributeName="opacity" from="1" to="0" dur="1s" begin="box2.end" />
 </rect>
 ```
