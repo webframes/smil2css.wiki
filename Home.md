@@ -1,6 +1,5 @@
-https://github.com/stevenvachon/smil2css/wiki/Roadmap-Features
-https://github.com/stevenvachon/smil2css/wiki/Limitations
+Welcome to **smil2css**.
 
 | [Limitations](Limitations)                                 | Roadmap Features                     |
 | :------------------------------------------ | :----------------------------------- |
-| `http://example.com/dir1/dir1-2/index.html` | `../dir1-2/`                         |
+| Detailed information on the limitations  | `../dir1-2/`                         |
