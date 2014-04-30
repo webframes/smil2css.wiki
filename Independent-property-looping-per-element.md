@@ -9,9 +9,6 @@ For example:
 ```
 This will rotate forever, but will only move from left to right *once*. However, trying to convert this with smil2css will not work as expected because CSS does not have this level of control. At this point, there are two options:
 
-### Let all properties loop
-When smil2css is presented with this issue, it will automatically decide that because at least *one property* has one or more repetitions, *all properties* should therefore repeat *indefinitely*. The alternative would have been to loop nothing at all.
-
 ### Restructure the SVG
 To achieve the same effect, you'd have to move things around to look something like the following example:
 ```xml
@@ -23,6 +20,9 @@ To achieve the same effect, you'd have to move things around to look something l
 </g>
 ```
 This will loop the shape's `<g>` container instead while allowing its animation to play only once.
+
+### Use something else
+As funny as it sounds, this is really the only other option. smil2css will throw an error if the `repeatCount` values sibling animation elements do not match.
 
 ### Why not auto-restructure in smil2css?
 It *could*, of course, but it'd be very assuming which could cause issues if the SVG document were to contain its own CSS for any of those elements.
