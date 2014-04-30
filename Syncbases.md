@@ -23,7 +23,7 @@ The above will play frames: 1, 2.
 ```
 The above will play frames: 1, 2 ... 1, 2 ... 1, 2.
 
-### `begin` list (looping, no delay)
+### `begin` list (looping, no initial delay)
 ```xml
 <rect width="100" height="100" visibility="hidden">
 	<animate id="frame1" attributeName="visibility" values="visible" dur="1s" begin="0s;frame2.end" />
@@ -33,6 +33,8 @@ The above will play frames: 1, 2 ... 1, 2 ... 1, 2.
 </circle>
 ```
 The above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely.
+
+### `begin` list (looping with initial delay)
 ```xml
 <rect width="100" height="100" visibility="hidden">
 	<animate id="frame1" attributeName="visibility" values="visible" dur="1s" begin="2s;frame2.end" />
