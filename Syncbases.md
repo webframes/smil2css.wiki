@@ -11,6 +11,8 @@ Syncbases are asynchronous time values that essentially create event listeners w
 </circle>
 ```
 The above will play frames: 1, 2.
+
+### `begin` list (no loop)
 ```xml
 <rect width="100" height="100" visibility="hidden">
 	<animate id="frame1" attributeName="visibility" values="visible" dur="1s" begin="0s;2s" />
