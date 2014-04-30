@@ -9,4 +9,4 @@ Syncbases are asynchronous time values that essentially create event listeners w
 	<animate id="frame2" attributeName="visibility" values="visible" dur="1s" begin="frame1.end" />
 </circle>
 ```
-This will play frames: 0, 1, 2 ... 0, 1, 2, etc.
+This will play frames: 1, 2, ... 1, 2, etc.
