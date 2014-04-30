@@ -11,6 +11,6 @@ CSS is not compatible with some SMIL features.
   * Specific time values:
     * [accessKey](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-AccessKeyValueSyntax), [event](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/begin#Event_example), [repeat](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-RepeatValueSyntax) and [wallclock-sync](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-WallclockSyncValueSyntax),  time values.
     * ~~Any of [these time values](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-ClockValueSyntax) *except* Metric.~~
-    * [Syncbase](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-SyncbaseValueSyntax) values (with two exceptions). [read more](#soon)
+    * [Syncbase](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-SyncbaseValueSyntax) values (with two exceptions). [read more](Syncbases)
     * ~~[lists](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists)~~
       * ~~The *only* exception is if it's `length==2` with `[1]` being a syncbase value that results in a looped animation ([example](#soon)). Any indexes beyond `[1]` will be ignored.~~
