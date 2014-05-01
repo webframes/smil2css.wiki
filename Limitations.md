@@ -22,3 +22,7 @@ Below is a list of unsupported SMIL features.
 Animation Elements | Status
 --- | ---
 `<animate>` | Partial
+`<animateColor>` | in v0.3
+`<animateTransform>` | in v0.3
+`<animateMotion>` | Impossible
+`<set>` | in v0.3
