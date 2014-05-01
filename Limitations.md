@@ -18,20 +18,8 @@ Below is a list of unsupported SMIL features.
       * ~~The *only* exception is if it's `length==2` with `[1]` being a syncbase value that results in a looped animation ([example](#soon)). Any indexes beyond `[1]` will be ignored.~~
 
 ## Current Status
-
-| Elements           | Status     |   | Attributes    | Status  |   | Timing Attributes | Status  |   | Value Attributes | Status     |
-|--------------------|------------|---|---------------|---------|---|-------------------|---------|---|------------------|------------|
-| <animate>          | Partial    |   | attributeName | Partial |   | begin             | Partial |   | accumulate       | Impossible |
-| <animateColor>     | No         |   | attributeType | No      |   | dur               | Yes     |   | additive         | Impossible |
-| <animateTransform> | No         |   | type          | No      |   | end               | Partial |   | calcMode         | No         |
-| <animateMotion>    | Impossible |   |               |         |   | min               | No      |   | values           | Yes        |
-| <mpath>            | Impossible |   |               |         |   | max               | No      |   | keyTimes         | Yes        |
-| <set>              | No         |   |               |         |   | restart           | No      |   | keySplines       | No         |
-|                    |            |   |               |         |   | repeatCount       | Yes     |   | from             | Yes        |
-|                    |            |   |               |         |   | repeatDur         | No      |   | to               | Yes        |
-|                    |            |   |               |         |   | fill              | No      |   | by               | No         |
-
-Elements | Status
+### Animation Elements
+Element | Status
 --- | ---
 `<animate>` | Partial
 `<animateColor>` | No
