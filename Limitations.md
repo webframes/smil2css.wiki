@@ -25,6 +25,7 @@ Animation Elements | Status
 `<animateColor>` | No
 `<animateTransform>` | No
 `<animateMotion>` | Impossible
+`<mpath>` | Impossible
 `<set>` | No
 
 Animation Attributes | Status
