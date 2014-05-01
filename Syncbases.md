@@ -1,4 +1,4 @@
-Syncbases are essentially event listeners created without the use of JavaScript. Due to their inherent nature, converting them to static CSS keyframes cannot support all of its features.
+Syncbases are essentially event listeners created without the use of JavaScript. Due to their inherent nature, converting them to static CSS keyframes cannot support all of their features.
 
 ## Accepted Uses
 ### `begin` (no loop)
