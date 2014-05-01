@@ -1,3 +1,4 @@
+# smil2css
 Welcome to **smil2css**.
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the project.
