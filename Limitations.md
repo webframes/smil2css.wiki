@@ -34,6 +34,7 @@ Animation Attributes | Status
 `type` | No
 
 Animation Timing Attributes | Status
+--- | ---
 `begin` | Partial
 `dur` | Yes
 `end` | Partial
