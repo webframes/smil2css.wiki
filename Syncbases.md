@@ -1,4 +1,4 @@
-Syncbases are asynchronous time values that essentially create event listeners without the use of JavaScript. As a result of their core functionality, converting them to synchronous timelines that CSS can handle only covers a few common uses.
+Syncbases are essentially event listeners created without the use of JavaScript. Due to their inherent nature, converting them to static CSS keyframes cannot support all of its features.
 
 ## Accepted Uses
 ### `begin` (no loop)
