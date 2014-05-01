@@ -31,6 +31,9 @@ Animation Attributes | Status
 --- | ---
 `attributeName` | Partial
 `attributeType` | No
+`type` | No
+
+Animation Timing Attributes | Status
 `begin` | Partial
 `dur` | Yes
 `end` | Partial
@@ -40,3 +43,13 @@ Animation Attributes | Status
 `repeatCount` | Yes
 `repeatDur` | No
 `fill` | No
+
+Animation Value Attributes | Status
+--- | ---
+`calcMode` | No
+`values` | Yes
+`keyTimes` | Yes
+`keySplines` | No
+`from` | Yes
+`to` | Yes
+`by` | No
