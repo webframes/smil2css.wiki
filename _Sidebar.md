@@ -1,4 +1,4 @@
-[Limitations](/stevenvachon/smil2css/wiki/Limitations)
+## [Limitations](/stevenvachon/smil2css/wiki/Limitations)
 Detailed information on the accepted and unaccepted uses of the library.
 
 Status
