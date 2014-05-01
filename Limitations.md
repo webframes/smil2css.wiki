@@ -19,7 +19,7 @@ Below is a list of unsupported SMIL features.
 
 ## Current Status
 
-Animation Elements | Status
+Elements | Status
 --- | ---
 `<animate>` | Partial
 `<animateColor>` | No
@@ -28,13 +28,13 @@ Animation Elements | Status
 `<mpath>` | Impossible
 `<set>` | No
 
-Animation Attributes | Status
+Attributes | Status
 --- | ---
 `attributeName` | Partial
 `attributeType` | No
 `type` | No
 
-Animation Timing Attributes | Status
+Timing Attributes | Status
 --- | ---
 `begin` | Partial
 `dur` | Yes
@@ -46,7 +46,7 @@ Animation Timing Attributes | Status
 `repeatDur` | No
 `fill` | No
 
-Animation Value Attributes | Status
+Value Attributes | Status
 --- | ---
 `accumulate` | Impossible
 `additive` | Impossible
