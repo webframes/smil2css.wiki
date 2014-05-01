@@ -19,6 +19,18 @@ Below is a list of unsupported SMIL features.
 
 ## Current Status
 
+| Elements           | Status     |   | Attributes    | Status  |   | Timing Attributes | Status  |   | Value Attributes | Status     |
+|--------------------|------------|---|---------------|---------|---|-------------------|---------|---|------------------|------------|
+| <animate>          | Partial    |   | attributeName | Partial |   | begin             | Partial |   | accumulate       | Impossible |
+| <animateColor>     | No         |   | attributeType | No      |   | dur               | Yes     |   | additive         | Impossible |
+| <animateTransform> | No         |   | type          | No      |   | end               | Partial |   | calcMode         | No         |
+| <animateMotion>    | Impossible |   |               |         |   | min               | No      |   | values           | Yes        |
+| <mpath>            | Impossible |   |               |         |   | max               | No      |   | keyTimes         | Yes        |
+| <set>              | No         |   |               |         |   | restart           | No      |   | keySplines       | No         |
+|                    |            |   |               |         |   | repeatCount       | Yes     |   | from             | Yes        |
+|                    |            |   |               |         |   | repeatDur         | No      |   | to               | Yes        |
+|                    |            |   |               |         |   | fill              | No      |   | by               | No         |
+
 Elements | Status
 --- | ---
 `<animate>` | Partial
