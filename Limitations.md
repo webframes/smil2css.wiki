@@ -17,12 +17,26 @@ Below is a list of unsupported SMIL features.
     * ~~[lists](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists)~~
       * ~~The *only* exception is if it's `length==2` with `[1]` being a syncbase value that results in a looped animation ([example](#soon)). Any indexes beyond `[1]` will be ignored.~~
 
-## asdf
+## Current Status
 
 Animation Elements | Status
 --- | ---
 `<animate>` | Partial
-`<animateColor>` | in v0.3
-`<animateTransform>` | in v0.3
+`<animateColor>` | No
+`<animateTransform>` | No
 `<animateMotion>` | Impossible
-`<set>` | in v0.3
+`<set>` | No
+
+Animation Attributes | Status
+--- | ---
+`attributeName` | Partial
+`attributeType` | No
+`begin` | Partial
+`dur` | Yes
+`end` | Partial
+`min` | No
+`max` | No
+`restart` | No
+`repeatCount` | Yes
+`repeatDur` | No
+`fill` | No
