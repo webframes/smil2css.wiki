@@ -19,6 +19,6 @@ Below is a list of unsupported SMIL features.
 
 ## asdf
 
-| Animation Elements | Status |
-| --- | --- |
+Animation Elements | Status
+--- | ---
 `<animate>` | Partial
