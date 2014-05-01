@@ -15,7 +15,6 @@ Below is a list of unsupported SMIL features.
     * ~~Any of [these time values](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-ClockValueSyntax) *except* Metric.~~
     * [Syncbase](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-SyncbaseValueSyntax) values (with two exceptions). [read more](Syncbases)
     * ~~[lists](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists)~~
-      * ~~The *only* exception is if it's `length==2` with `[1]` being a syncbase value that results in a looped animation ([example](#soon)). Any indexes beyond `[1]` will be ignored.~~
 
 ## Current Status
 ### Animation Elements
