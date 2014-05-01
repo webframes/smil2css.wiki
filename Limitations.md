@@ -15,27 +15,3 @@ Below is a list of unsupported SMIL features.
     * ~~Any of [these time values](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-ClockValueSyntax) *except* Metric.~~
     * [Syncbase](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-SyncbaseValueSyntax) values (with two exceptions). [read more](Syncbases)
     * ~~[lists](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists)~~
-
-## Current Status
-### Animation Elements
-Element | Status
---- | ---
-`<animate>` | Partial
-`<animateColor>` | No
-`<animateTransform>` | No
-`<animateMotion>` | Impossible
-`<mpath>` | Impossible
-`<set>` | No
-
-### Animation Attributes
-| Attributes      | Status  |   | Timing Attributes | Status  |   | Value Attributes | Status     |
-|-----------------|---------|---|-------------------|---------|---|------------------|------------|
-| `attributeName` | Partial |   | `begin`           | Partial |   | `accumulate`     | Impossible |
-| `attributeType` | No      |   | `dur`             | Yes     |   | `additive`       | Impossible |
-| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | No         |
-|                 |         |   | `min`             | No      |   | `values`         | Yes        |
-|                 |         |   | `max`             | No      |   | `keyTimes`       | Yes        |
-|                 |         |   | `restart`         | No      |   | `keySplines`     | No         |
-|                 |         |   | `repeatCount`     | Yes     |   | `from`           | Yes        |
-|                 |         |   | `repeatDur`       | No      |   | `to`             | Yes        |
-|                 |         |   | `fill`            | No      |   | `by`             | No         |
