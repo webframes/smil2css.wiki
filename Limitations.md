@@ -21,4 +21,4 @@ Below is a list of unsupported SMIL features.
 
 | Animation Elements | Status |
 | --- | --- |
-| `<animate>` | Partial
+`<animate>` | Partial
