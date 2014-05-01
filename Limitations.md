@@ -48,6 +48,7 @@ Animation Timing Attributes | Status
 
 Animation Value Attributes | Status
 --- | ---
+`accumulate` | Impossible
 `additive` | Impossible
 `calcMode` | No
 `values` | Yes
