@@ -28,7 +28,7 @@ Element | Status
 `<mpath>` | Impossible
 `<set>` | No
 
-## Animation Attributes
+### Animation Attributes
 | Attributes      | Status  |   | Timing Attributes | Status  |   | Value Attributes | Status     |
 |-----------------|---------|---|-------------------|---------|---|------------------|------------|
 | `attributeName` | Partial |   | `begin`           | Partial |   | `accumulate`     | Impossible |
@@ -40,33 +40,3 @@ Element | Status
 |                 |         |   | `repeatCount`     | Yes     |   | `from`           | Yes        |
 |                 |         |   | `repeatDur`       | No      |   | `to`             | Yes        |
 |                 |         |   | `fill`            | No      |   | `by`             | No         |
-
-Attributes | Status
---- | ---
-`attributeName` | Partial
-`attributeType` | No
-`type` | No
-
-Timing Attributes | Status
---- | ---
-`begin` | Partial
-`dur` | Yes
-`end` | Partial
-`min` | No
-`max` | No
-`restart` | No
-`repeatCount` | Yes
-`repeatDur` | No
-`fill` | No
-
-Value Attributes | Status
---- | ---
-`accumulate` | Impossible
-`additive` | Impossible
-`calcMode` | No
-`values` | Yes
-`keyTimes` | Yes
-`keySplines` | No
-`from` | Yes
-`to` | Yes
-`by` | No
