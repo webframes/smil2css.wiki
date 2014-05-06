@@ -21,6 +21,7 @@ Element | Status
 |                 |         |   | `repeatDur`       | No      |   | `to`             | Yes     |
 |                 |         |   | `fill`            | No      |   | `by`             | No      |
 
+### Notes
 <ol>
 <li name="cite-note1">Only <code>"display"</code>,<code>"visibility"</code> supported.</li>
 <li name="cite-note2">Syncbase <code>"id.begin"</code> not supported.</li>
