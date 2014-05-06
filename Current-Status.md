@@ -12,14 +12,14 @@ Element | Status
 <table>
   <thead>
     <tr>
-      <th>Attributes</th>
+      <th></th>
       <th>Attribute</th>
       <th>Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th rowspan="3"></th>
+      <th rowspan="3">Attributes</th>
       <td><code>attributeName</code></td>
       <td>Partial<sup>[<a href="#cite-note1">1</a>]</sup></td>
     </tr>
