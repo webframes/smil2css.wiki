@@ -11,9 +11,9 @@ Element | Status
 ## Animation Attributes
 | Attributes      | Status  |   | Timing Attributes | Status  |   | Value Attributes | Status  |
 |-----------------|---------|---|-------------------|---------|---|------------------|---------|
-| `attributeName` | Partial |   | `begin`           | Partial |   | `accumulate`     | No      |
+| `attributeName` | Partial<sup>[[1](#cite-note1)]</sup> |   | `begin`           | Partial<sup>[[2](#cite-note2)]</sup> |   | `accumulate`     | No      |
 | `attributeType` | No      |   | `dur`             | Yes     |   | `additive`       | No      |
-| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | Partial<sup>[[1](#cite-note1)]</sup> |
+| `type`          | No      |   | `end`             | Partial<sup>[[3](#cite-note3)]</sup> |   | `calcMode`       | Partial<sup>[[4](#cite-note4)]</sup> |
 |                 |         |   | `min`             | No      |   | `values`         | Yes     |
 |                 |         |   | `max`             | No      |   | `keyTimes`       | Yes     |
 |                 |         |   | `restart`         | No      |   | `keySplines`     | No      |
@@ -22,5 +22,8 @@ Element | Status
 |                 |         |   | `fill`            | No      |   | `by`             | No      |
 
 <ol>
-<li name="cite-note1">Only <code>"discrete"</code> supported.</li>
+<li name="cite-note1">Only <code>"display"</code>,<code>"visibility"</code> supported.</li>
+<li name="cite-note2">Syncbase <code>".begin"</code> not supported.</li>
+<li name="cite-note3">Syncbases not supported.</li>
+<li name="cite-note4">Only <code>"discrete"</code> supported.</li>
 </ol>
