@@ -9,7 +9,7 @@ Element | Status
 `<set>` | No
 
 ## Animation Attributes
-<table style="width:100%">
+<table>
   <thead>
     <tr>
       <th></th>
