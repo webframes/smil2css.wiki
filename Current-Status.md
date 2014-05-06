@@ -14,7 +14,7 @@ Element | Status
     <tr>
       <th></th>
       <th align="left">Attribute</th>
-      <th>Status</th>
+      <th align="left">Status</th>
     </tr>
   </thead>
   <tbody>
