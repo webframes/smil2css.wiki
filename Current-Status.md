@@ -32,6 +32,84 @@ Element | Status
       <td>No</td>
     </tr>
   </tbody>
+  <tbody>
+    <tr>
+      <th rowspan="9">Timing Attributes</th>
+      <td><code>begin</code></td>
+      <td>Partial<sup>[<a href="#cite-note2">2</a>]</sup></td>
+    </tr>
+    <tr>
+      <td><code>dur</code></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td><code>end</code></td>
+      <td>Partial<sup>[<a href="#cite-note3">3</a>]</sup></td>
+    </tr>
+    <tr>
+      <td><code>min</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>max</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>restart</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>repeatCount</code></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td><code>repeatDur</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>fill</code></td>
+      <td>No</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th rowspan="9">Value Attributes</th>
+      <td><code>accumulate</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>additive</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>calcMode</code></td>
+      <td>Partial<sup>[<a href="#cite-note4">4</a>]</sup></td>
+    </tr>
+    <tr>
+      <td><code>values</code></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td><code>keyTimes</code></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td><code>keySplines</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>from</code></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td><code>to</code></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td><code>by</code></td>
+      <td>No</td>
+    </tr>
+  </tbody>
 </table>
 
 | Attributes      | Status  |   | Timing Attributes | Status  |   | Value Attributes | Status  |
