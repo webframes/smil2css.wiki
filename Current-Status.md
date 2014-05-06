@@ -13,7 +13,7 @@ Element | Status
 |-----------------|---------|---|-------------------|---------|---|------------------|---------|
 | `attributeName` | Partial |   | `begin`           | Partial |   | `accumulate`     | No      |
 | `attributeType` | No      |   | `dur`             | Yes     |   | `additive`       | No      |
-| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | Partial<sup>[1]</sup> |
+| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | Partial<sup>[[1](#calcMode)]</sup> |
 |                 |         |   | `min`             | No      |   | `values`         | Yes     |
 |                 |         |   | `max`             | No      |   | `keyTimes`       | Yes     |
 |                 |         |   | `restart`         | No      |   | `keySplines`     | No      |
@@ -21,4 +21,4 @@ Element | Status
 |                 |         |   | `repeatDur`       | No      |   | `to`             | Yes     |
 |                 |         |   | `fill`            | No      |   | `by`             | No      |
 
-<a href="#">asdf</a>
+<sup name="calcMode">1</sup>asdf
