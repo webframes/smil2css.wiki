@@ -13,7 +13,7 @@ Element | Status
 |-----------------|---------|---|-------------------|---------|---|------------------|---------|
 | `attributeName` | Partial |   | `begin`           | Partial |   | `accumulate`     | No      |
 | `attributeType` | No      |   | `dur`             | Yes     |   | `additive`       | No      |
-| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | Partial<sup>[[1](#calcMode)]</sup> |
+| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | Partial<sup>[[1](#cite-note1)]</sup> |
 |                 |         |   | `min`             | No      |   | `values`         | Yes     |
 |                 |         |   | `max`             | No      |   | `keyTimes`       | Yes     |
 |                 |         |   | `restart`         | No      |   | `keySplines`     | No      |
@@ -21,4 +21,6 @@ Element | Status
 |                 |         |   | `repeatDur`       | No      |   | `to`             | Yes     |
 |                 |         |   | `fill`            | No      |   | `by`             | No      |
 
-<sup name="calcMode">1</sup>asdf
+<ol>
+<li name="cite-note1">Only `"discrete"` supported.</li>
+</ol>
