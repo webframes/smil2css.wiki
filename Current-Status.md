@@ -22,5 +22,5 @@ Element | Status
 |                 |         |   | `fill`            | No      |   | `by`             | No      |
 
 <ol>
-<li name="cite-note1">Only `"discrete"` supported.</li>
+<li name="cite-note1">Only <code>"discrete"</code> supported.</li>
 </ol>
