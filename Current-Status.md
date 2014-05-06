@@ -9,6 +9,21 @@ Element | Status
 `<set>` | No
 
 ## Animation Attributes
+<table>
+  <thead>
+    <tr>
+      <th>Attributes</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>attributeName</code></td>
+      <td>Partial<sup>[[1](#cite-note1)]</sup></td>
+    </tr>
+  </tbody>
+</table>
+
 | Attributes      | Status  |   | Timing Attributes | Status  |   | Value Attributes | Status  |
 |-----------------|---------|---|-------------------|---------|---|------------------|---------|
 | `attributeName` | Partial<sup>[[1](#cite-note1)]</sup> |   | `begin`           | Partial<sup>[[2](#cite-note2)]</sup> |   | `accumulate`     | No      |
