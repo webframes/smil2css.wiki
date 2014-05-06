@@ -12,14 +12,24 @@ Element | Status
 <table>
   <thead>
     <tr>
+      <th></th>
       <th>Attributes</th>
       <th>Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <th rowspan="3"></th>
       <td><code>attributeName</code></td>
       <td>Partial<sup>[<a href="#cite-note1">1</a>]</sup></td>
+    </tr>
+    <tr>
+      <td><code>attributeType</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>type</code></td>
+      <td>No</td>
     </tr>
   </tbody>
 </table>
