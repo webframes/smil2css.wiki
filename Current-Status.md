@@ -19,7 +19,7 @@ Element | Status
   <tbody>
     <tr>
       <td><code>attributeName</code></td>
-      <td>Partial<sup>[[1](#cite-note1)]</sup></td>
+      <td>Partial<sup>[<a href="#cite-note1">1</a>]</sup></td>
     </tr>
   </tbody>
 </table>
