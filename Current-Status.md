@@ -13,7 +13,7 @@ Element | Status
 |-----------------|---------|---|-------------------|---------|---|------------------|------------|
 | `attributeName` | Partial |   | `begin`           | Partial |   | `accumulate`     | Impossible |
 | `attributeType` | No      |   | `dur`             | Yes     |   | `additive`       | Impossible |
-| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | No         |
+| `type`          | No      |   | `end`             | Partial |   | `calcMode`       | Partial    |
 |                 |         |   | `min`             | No      |   | `values`         | Yes        |
 |                 |         |   | `max`             | No      |   | `keyTimes`       | Yes        |
 |                 |         |   | `restart`         | No      |   | `keySplines`     | No         |
