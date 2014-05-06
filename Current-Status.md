@@ -13,7 +13,7 @@ Element | Status
   <thead>
     <tr>
       <th></th>
-      <th>Attribute</th>
+      <th align="left">Attribute</th>
       <th>Status</th>
     </tr>
   </thead>
