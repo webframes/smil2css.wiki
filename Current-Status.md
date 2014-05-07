@@ -115,7 +115,7 @@ Element | Status
 ### Notes
 <ol>
 <li name="cite-note1">Only <code>"display"</code>,<code>"visibility"</code> supported.</li>
-<li name="cite-note2">Syncbase <code>"id.begin"</code> not supported.</li>
-<li name="cite-note3">Syncbases not supported.</li>
+<li name="cite-note2">Syncbase <code>"id.begin"</code> not supported. <a href="Independent-property-looping-per-element">more info on syncbases</a></li>
+<li name="cite-note3">Syncbases not supported. <a href="Independent-property-looping-per-element">more info on syncbases</a></li>
 <li name="cite-note4">Only <code>"discrete"</code> supported.</li>
 </ol>
