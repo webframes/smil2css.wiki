@@ -5,6 +5,7 @@ Both SVG and CSS allow you to create repeating animations that begin after an in
     <animate attributeName="x" from="0" to="100" dur="1s" begin="3s" repeatCount="2" />
 </rect>
 ```
+resulting in:
 ```css
 <rect width="100" height="100" style="animation:_smil1 1s 3s 2" />
 ```
