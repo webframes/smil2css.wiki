@@ -1,3 +1,3 @@
-Both SVG and CSS allow you to create repeating animations that begin after an initial delay. 
+Both SVG and CSS allow you to create repeating animations that begin after an initial delay. Synchronizing them can be an issue in CSS as they won't always start at the same time.
 
-By default, smil2css will recommend that you do not convert to CSS that uses animation delays. You can override this with the `ignoreRecommendations` or `-i` (command line) options.
+By default, smil2css will recommend that you do not convert to CSS that uses animation delays. You can override this with the `ignoreRecommendations` or `-i` (command line) options. To work around the issue, you could try a [negative delay trick](http://stackoverflow.com/questions/15868431/keyframe-animations-not-in-sync#answer-21175442).
