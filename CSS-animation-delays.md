@@ -5,5 +5,8 @@ Both SVG and CSS allow you to create repeating animations that begin after an in
     <animate attributeName="x" from="0" to="100" dur="1s" begin="3s" repeatCount="2" />
 </rect>
 ```
+```css
+<rect width="100" height="100" style="animation:_smil1 1s 3s 2" />
+```
 
 By default, smil2css will recommend that you do not convert files that will result in using such delays. You can override this with the `force` option. Once outputted, you could try working around the issue with a [negative delay trick](http://stackoverflow.com/questions/15868431/keyframe-animations-not-in-sync#answer-21175442), but this will change the start position of the animation.
