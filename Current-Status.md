@@ -119,7 +119,7 @@ Element | Status
   <ul>
     <li>Supported: <a href="http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists">value-list</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#Clock-value">clock-values</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/begin#Usage_context">syncbase-values</a></li>
     <li>Not supported: <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/begin#Usage_context">wallclock-sync-values</a>
-    <li>Syncbase <code>"id.begin"</code> and offset syncbases not supported. <a href="Independent-property-looping-per-element">more on syncbases</a></li>
+    <li>Not supported: syncbase <code>"id.begin"</code> and offset syncbases. <a href="Independent-property-looping-per-element">more on syncbases</a></li>
     <li>Wall-clock values not supported.</li>
   </ul>
 </li>
