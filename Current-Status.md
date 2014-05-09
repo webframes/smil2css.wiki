@@ -2,11 +2,11 @@
 Element | Status
 --- | ---
 `<animate>` | Partial
-`<animateColor>` | No✗✓ ✘✔︎
-`<animateTransform>` | No
+`<animateColor>` | ✗✗✓ ✘✔︎
+`<animateTransform>` | ✗
 `<animateMotion>` | Impossible
 `<mpath>` | Impossible
-`<set>` | No
+`<set>` | ✗
 
 ## Animation Attributes
 <table>
@@ -25,11 +25,11 @@ Element | Status
     </tr>
     <tr>
       <td><code>attributeType</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>type</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
   </tbody>
   <tbody>
@@ -44,19 +44,19 @@ Element | Status
     </tr>
     <tr>
       <td><code>end</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>min</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>max</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>restart</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>repeatCount</code></td>
@@ -79,7 +79,7 @@ Element | Status
     </tr>
     <tr>
       <td><code>additive</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>calcMode</code></td>
@@ -95,7 +95,7 @@ Element | Status
     </tr>
     <tr>
       <td><code>keySplines</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>from</code></td>
@@ -107,7 +107,7 @@ Element | Status
     </tr>
     <tr>
       <td><code>by</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
   </tbody>
 </table>
