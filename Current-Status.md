@@ -4,8 +4,8 @@ Element | Status
 `<animate>` | Partial
 `<animateColor>` | ✗
 `<animateTransform>` | ✗
-`<animateMotion>` | Impossible
-`<mpath>` | Impossible
+`<animateMotion>` | ✗
+`<mpath>` | ✗
 `<set>` | ✗
 
 ## Animation Attributes
