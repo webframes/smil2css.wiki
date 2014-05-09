@@ -123,5 +123,5 @@ Element | Status
 </li>
 <li name="cite-note3"><code>"indefinite"</code> not supported.</li>
 <li name="cite-note4">Supports <code>"remove"</code>, not <code>"freeze"</code>.</li>
-<li name="cite-note5">Only <code>"discrete"</code> supported.</li>
+<li name="cite-note5">Supports <code>"discrete"</code>, not <code>"linear"</code>,<code>"pace"</code>.</li>
 </ol>
