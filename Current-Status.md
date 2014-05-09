@@ -2,7 +2,7 @@
 Element | Status
 --- | ---
 `<animate>` | Partial
-`<animateColor>` | <span style="color:red">✗</span>
+`<animateColor>` | ✗
 `<animateTransform>` | ✗
 `<animateMotion>` | Impossible
 `<mpath>` | Impossible
@@ -25,7 +25,7 @@ Element | Status
     </tr>
     <tr>
       <td><code>attributeType</code></td>
-      <td>✗</td>
+      <td><span style="color:red">✗</span></td>
     </tr>
     <tr>
       <td><code>type</code></td>
