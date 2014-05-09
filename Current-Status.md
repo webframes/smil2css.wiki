@@ -2,7 +2,7 @@
 Element | Status
 --- | ---
 `<animate>` | Partial
-`<animateColor>` | <font color="red">✗</font>
+`<animateColor>` | <span style="color:red">✗</span>
 `<animateTransform>` | ✗
 `<animateMotion>` | Impossible
 `<mpath>` | Impossible
