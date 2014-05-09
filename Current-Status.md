@@ -25,7 +25,7 @@ Element | Status
     </tr>
     <tr>
       <td><code>attributeType</code></td>
-      <td>>✗</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>type</code></td>
