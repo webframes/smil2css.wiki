@@ -68,7 +68,7 @@ Element | Status
     </tr>
     <tr>
       <td><code>fill</code></td>
-      <td>No</td>
+      <td>Partial<sup>[<a href="#cite-note2">2</a>]</sup></td>
     </tr>
   </tbody>
   <tbody>
