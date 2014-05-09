@@ -1,7 +1,7 @@
 ## Animation Elements
 Element | Status
 --- | ---
-`<animate>` | Partial
+`<animate>` | ✓
 `<animateColor>` | ✗
 `<animateTransform>` | ✗
 `<animateMotion>` | ✗
