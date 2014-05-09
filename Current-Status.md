@@ -2,7 +2,7 @@
 Element | Status
 --- | ---
 `<animate>` | Partial
-`<animateColor>` | ✗✗✓ ✘✔︎
+`<animateColor>` | ✗ ✘✔︎
 `<animateTransform>` | ✗
 `<animateMotion>` | Impossible
 `<mpath>` | Impossible
@@ -40,7 +40,7 @@ Element | Status
     </tr>
     <tr>
       <td><code>dur</code></td>
-      <td>Yes</td>
+      <td>✓</td>
     </tr>
     <tr>
       <td><code>end</code></td>
@@ -60,11 +60,11 @@ Element | Status
     </tr>
     <tr>
       <td><code>repeatCount</code></td>
-      <td>Yes</td>
+      <td>✓</td>
     </tr>
     <tr>
       <td><code>repeatDur</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>fill</code></td>
@@ -75,7 +75,7 @@ Element | Status
     <tr>
       <th rowspan="9">Value Attributes</th>
       <td><code>accumulate</code></td>
-      <td>No</td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>additive</code></td>
@@ -87,11 +87,11 @@ Element | Status
     </tr>
     <tr>
       <td><code>values</code></td>
-      <td>Yes</td>
+      <td>✓</td>
     </tr>
     <tr>
       <td><code>keyTimes</code></td>
-      <td>Yes</td>
+      <td>✓</td>
     </tr>
     <tr>
       <td><code>keySplines</code></td>
@@ -99,11 +99,11 @@ Element | Status
     </tr>
     <tr>
       <td><code>from</code></td>
-      <td>Yes</td>
+      <td>✓</td>
     </tr>
     <tr>
       <td><code>to</code></td>
-      <td>Yes</td>
+      <td>✓</td>
     </tr>
     <tr>
       <td><code>by</code></td>
