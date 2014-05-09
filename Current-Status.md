@@ -117,6 +117,7 @@ Element | Status
 <li name="cite-note1">Only <code>"display"</code>,<code>"visibility"</code> supported.</li>
 <li name="cite-note2">
   <ul>
+    <li>Supports <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#Clock-value">clock-values</a></li>
     <li>Syncbase <code>"id.begin"</code> and offset syncbases not supported. <a href="Independent-property-looping-per-element">more on syncbases</a></li>
     <li>Wall-clock values not supported.</li>
   </ul>
