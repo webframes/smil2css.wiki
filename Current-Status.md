@@ -117,7 +117,7 @@ Element | Status
 <li name="cite-note1">Only <code>"display"</code>,<code>"visibility"</code> supported.</li>
 <li name="cite-note2">
   <ul>
-    <li>Syncbase <code>"id.begin"</code> and offset syncbases not supported. <a href="Independent-property-looping-per-element">more info on syncbase support</a></li>
+    <li>Syncbase <code>"id.begin"</code> and offset syncbases not supported. <a href="Independent-property-looping-per-element">more on sync bases</a></li>
     <li>Wall-clock values not supported.</li>
   </ul>
 </li>
