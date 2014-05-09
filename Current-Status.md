@@ -122,6 +122,6 @@ Element | Status
   </ul>
 </li>
 <li name="cite-note3"><code>"indefinite"</code> not supported.</li>
-<li name="cite-note4">Only <code>"remove"</code> supported.</li>
+<li name="cite-note4">Supports <code>"remove"</code>, not <code>"freeze"</code>.</li>
 <li name="cite-note5">Only <code>"discrete"</code> supported.</li>
 </ol>
