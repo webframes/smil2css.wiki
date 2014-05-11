@@ -5,4 +5,4 @@ This wiki is the main source of documentation for **developers** working with (o
 ## Quick navigation
 [Limitations](Limitations) | [Status](Current-Status) | [Roadmap](Roadmap-Features)
 --- | --- | ---
-Detailed information on the accepted and unaccepted uses of the library. | A list of features that are currently implemented. | Features that should soon make their way into future releases.
+A list of features that *cannot* be implemented. | A list of features that are currently implemented. | Features that should soon make their way into future releases.
