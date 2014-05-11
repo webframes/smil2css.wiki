@@ -44,4 +44,4 @@ The above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely.
 	<animate id="frame2" attributeName="visibility" values="visible" dur="1s" begin="frame1.end" />
 </circle>
 ```
-After an initial two-second delay, the above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely. While this actually *is* accurately converted, browsers have difficulty with playback. <a href="CSS-animation-delays">more info</a>
+After an initial two-second delay, the above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely. While this actually *does* convert accurately, browsers have difficulty with playback. <a href="CSS-animation-delays">more info</a>
