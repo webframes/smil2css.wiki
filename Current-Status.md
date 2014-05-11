@@ -119,7 +119,7 @@ Element | Status
   <ul>
     <li>Supports <a href="http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists">value-list</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#Clock-value">clock-values</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/begin#Usage_context">syncbase-values</a>*</li>
     <li>Does not support offset-values, event-values, repeat-values, accessKey-values, wallclock-sync-values or <code>"indefinite"</code>.</li>
-    <li>* syncbase <code>"id.begin"</code> and offset syncbases not supported. <a href="Independent-property-looping-per-element">more on syncbases</a></li>
+    <li>* syncbase <code>"id.begin"</code> and offset syncbases not supported. <a href="Syncbases">more on syncbases</a></li>
   </ul>
 </li>
 <li name="cite-note3">Supports <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#Clock-value">clock-values</a>, not <code>"indefinite"</code>.</li>
