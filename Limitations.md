@@ -14,4 +14,3 @@ Below is a list of unsupported SMIL features.
   * Specific time values:
     * [accessKey](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-AccessKeyValueSyntax), [event](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/begin#Event_example), [repeat](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-RepeatValueSyntax) and [wallclock-sync](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-WallclockSyncValueSyntax) time values.
     * Some [syncbase](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-SyncbaseValueSyntax) values. [read more](Syncbases)
-    * ~~[lists](http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists)~~
