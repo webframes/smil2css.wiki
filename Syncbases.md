@@ -46,7 +46,7 @@ The above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely.
 After an initial two second delay, the above will play frames: 1, 2 ... 1, 2 ... 1, 2, etc. indefinitely.
 
 ## Unaccepted Uses
-### ~~Delayed Loop~~
+### Delayed Loop
 ```xml
 <rect width="100" height="100" visibility="hidden">
 	<animate id="frame1" attributeName="visibility" values="visible" dur="1s" begin="2s;frame2.end" />
