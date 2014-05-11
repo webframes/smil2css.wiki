@@ -118,7 +118,7 @@ Element | Status
 <li name="cite-note2">
   <ul>
     <li>Supports <a href="http://www.w3.org/TR/2001/REC-smil-animation-20010904/#Timing-EvaluationOfBeginEndTimeLists">value-list</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#Clock-value">clock-values</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/begin#Usage_context">syncbase-values</a>*</li>
-    <li>Does not support offset-values, event-values, repeat-values, accessKey-values, <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/begin#Usage_context">wallclock-sync-values</a> or <code>"indefinite"</code>.</li>
+    <li>Does not support offset-values, event-values, repeat-values, accessKey-values, wallclock-sync-values or <code>"indefinite"</code>.</li>
     <li>*Note: syncbase <code>"id.begin"</code> and offset syncbases not supported. <a href="Independent-property-looping-per-element">more on syncbases</a></li>
   </ul>
 </li>
