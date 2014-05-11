@@ -1,4 +1,4 @@
-CSS is not compatible with some SMIL features. Most incompatibilities will throw an error, preventing useless output. However, it's possible that some may have been undetected, so be sure to check the output file in a browser.
+CSS is not compatible with some SMIL features. Most incompatibilities will throw an error, preventing useless output. However, it's possible that some remain undetected, so be sure to check the output file in a browser.
 
 Below is a list of unsupported SMIL features.
 
