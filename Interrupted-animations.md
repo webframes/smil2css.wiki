@@ -1,4 +1,4 @@
-Any non-discrete animation that is to be abruptly cut off—for the purpose of a repeat or not—will result in an error. This can typically be caused by the use of `repeatDur`,`end` and/or syncbases.
+Any non-discrete animation that is to be abruptly cut off—for the purpose of a repeat or not—will result in an error. This can typically be caused by the use of `end`,`repeatDur` and/or syncbases.
 
 ```xml
 <rect width="100" height="100">
