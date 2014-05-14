@@ -6,4 +6,4 @@ Any non-discrete animation that is to be abruptly cut off—for the purpose of a
 </rect>
 ```
 
-Technically, this is not impossible, but I have no use for this and haven't the time to calculate the interpolations necessary to  make it happen. Feel free to submit a pull request.
+Technically, this is not impossible, but I have no use for this nor the time to calculate the necessary interpolations. Feel free to submit a pull request.
