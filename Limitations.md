@@ -4,7 +4,7 @@ Below is a list of unsupported SMIL features.
 
 ## Most common:
   * Motion path elements: [`<animateMotion>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion),[`<mpath>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/mpath).
-  * Unmatching `repeatCount` and `begin` per display element. [read more](Independent-property-looping-per-element)
+  * Unmatching `repeatCount` per display element. [read more](Independent-property-looping-per-element)
   * Reptitions that do not start at 0s. [read more](CSS-animation-delays)
   * Repeating or ending a non-discrete animation before it has completed its current iteration.
 
