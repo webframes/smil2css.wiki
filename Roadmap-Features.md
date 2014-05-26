@@ -3,7 +3,7 @@
 * Attributes: `calcMode`,`fill`,`keySplines`,`min`,`max`,`repeatDur`,`restart`
 * Elements: `<animateColor>`,`<animateTransform>`,`<set>`
 * Time values: offset-syncbase
-* swap [cheerio](https://github.com/cheeriojs/cheerio) and [css](https://github.com/visionmedia/css) for [jsdom](https://github.com/tmpvar/jsdom) (or [domino](https://github.com/jacomyal/domino.js)) and jquery to support more advanced CSS styles
+* swap [cheerio](https://github.com/cheeriojs/cheerio) and [css](https://github.com/visionmedia/css) for [jsdom](https://github.com/tmpvar/jsdom) (or [domino](https://github.com/jacomyal/domino.js)) and [jquery](https://github.com/jquery/jquery) to support more advanced CSS styles
 * …and some seemingly impossible features:
   * `<animateMotion>`,`<mpath>` elements
   * `additive`,`accumulate`,`by` attributes
