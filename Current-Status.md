@@ -73,7 +73,11 @@ Element | Status
   </tbody>
   <tbody>
     <tr>
-      <th rowspan="9">Value Attributes</th>
+      <th rowspan="11">Value Attributes</th>
+      <td><code>accelerate</code></td>
+      <td>✗</td>
+    </tr>
+    <tr>
       <td><code>accumulate</code></td>
       <td>✗</td>
     </tr>
@@ -84,6 +88,10 @@ Element | Status
     <tr>
       <td><code>calcMode</code></td>
       <td>Partial<sup>[<a href="#cite-note5">5</a>]</sup></td>
+    </tr>
+    <tr>
+      <td><code>decelerate</code></td>
+      <td>✗</td>
     </tr>
     <tr>
       <td><code>values</code></td>
