@@ -9,3 +9,5 @@
   * `<animateMotion>`,`<mpath>` elements
   * `additive`,`accumulate`,`by` attributes
   * Unmatching `begin`,`repeatCount` attribute values among sibling animation elements
+
+CSS motion paths are now possible with https://www.chromestatus.com/feature/6190642178818048
