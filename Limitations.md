@@ -3,7 +3,7 @@ CSS is not compatible with some SMIL features. Most incompatibilities will throw
 Below is a list of unsupported SMIL features.
 
 ## Most common:
-  * Motion path elements: [`<animateMotion>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion),[`<mpath>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/mpath).
+  * ~~Motion path elements: [`<animateMotion>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion),[`<mpath>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/mpath).~~
   * Unmatching `repeatCount` per display element. [read more](Independent-property-looping-per-element)
   * Reptitions with an initial delay. [read more](CSS-animation-delays)
   * Interrupting non-discrete animations. [read more](Interrupted-animations)
